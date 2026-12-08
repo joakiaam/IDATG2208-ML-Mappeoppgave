@@ -1,0 +1,3 @@
+[submodule "external/LightGBM-ToaD"]
+	path = external/LightGBM-ToaD
+	url = https://github.com/TinyAIoT/LightGBM-ToaD.git
