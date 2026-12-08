@@ -1,4 +1,8 @@
+# Python and IDE folders
 .venv/
+.idea/
+
+# Other folders
 data/
 models/
-.idea/
+.old/
