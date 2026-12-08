@@ -6,7 +6,7 @@ from sklearn.datasets import fetch_california_housing, fetch_covtype
 from sklearn.model_selection import train_test_split
 
 SEED = 42
-OUT = Path("data")
+OUT = Path("../data")
 OUT.mkdir(exist_ok=True)
 
 def save(name, X, y, stratify=None):
