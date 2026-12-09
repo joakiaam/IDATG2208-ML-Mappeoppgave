@@ -10,6 +10,7 @@ random_state=42) in their experiments/python/get_dataset.py.
 
 Usage:  uv run python python/data.py     # download both into data/raw/ once
 """
+import os
 import subprocess
 from functools import cache
 from pathlib import Path
@@ -51,8 +52,12 @@ def _raw(name: str):
         bz = RAW / "covtype.libsvm.binary.bz2"
         if not bz.exists():
             RAW.mkdir(parents=True, exist_ok=True)
+            # Download to a private temp file, then rename atomically: parallel workers may
+            # all get here, and none may read a half-written file just because it exists.
+            tmp = bz.with_name(f"{bz.name}.{os.getpid()}.part")
             # curl, not urllib: Python 3.14 rejects this server's certificate (no Subject Key Identifier)
-            subprocess.run(["curl", "-sSfL", "-o", str(bz), COVTYPE_URL], check=True)
+            subprocess.run(["curl", "-sSfL", "-o", str(tmp), COVTYPE_URL], check=True)
+            os.replace(tmp, bz)
         X, y = load_svmlight_file(str(bz))
         return X, (y == 2).astype(np.float64)  # labels 1/2 -> 0/1, as in get_dataset.py
     raise ValueError(f"unknown dataset {name!r}, expected one of {DATASETS}")
