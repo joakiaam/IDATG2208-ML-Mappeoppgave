@@ -6,5 +6,4 @@
 data/
 models/
 .old/
-results/
-python/
+results/cache
