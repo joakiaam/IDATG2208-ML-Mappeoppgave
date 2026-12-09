@@ -10,6 +10,9 @@
 #
 # Safe to run again: it rebuilds the fork from scratch each time.
 
+# Re-run under bash if started as `sh setup.sh` (dash on Ubuntu lacks arrays/[[ ]]).
+[ -n "${BASH_VERSION:-}" ] || exec bash "$0" "$@"
+
 set -euo pipefail
 
 # ---------------------------------------------------------------------------
@@ -38,7 +41,8 @@ echo "git, uv, cmake and c++ found."
 # ---------------------------------------------------------------------------
 # 2. OpenMP (macOS only: Apple clang ships without it)
 # ---------------------------------------------------------------------------
-CMAKE_ARGS=()
+# GCC 15+ no longer includes <cstdint> transitively; the fork's json11.cpp relies on it.
+CMAKE_ARGS=("-DCMAKE_CXX_FLAGS=-include cstdint")
 if [[ "$(uname -s)" == "Darwin" ]]; then
     step "macOS detected: making sure libomp is installed"
     command -v brew >/dev/null 2>&1 || fail "Homebrew not found. Install it from https://brew.sh"
