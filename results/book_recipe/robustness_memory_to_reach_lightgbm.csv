@@ -1,0 +1,321 @@
+dataset,condition,seed,method,target_error,kb,reached,ratio
+california_housing,clean,0,Book recipe,0.44413236481940976,106.46875,True,1.4173393014382154
+california_housing,clean,0,LightGBM,0.44413236481940976,150.90234375,True,1.0
+california_housing,clean,0,ToaD w/ penalty,0.44413236481940976,44.04443359375,True,3.4261388202166225
+california_housing,clean,0,ToaD w/o penalty,0.44413236481940976,44.04443359375,True,3.4261388202166225
+california_housing,clean,1,Book recipe,0.4557376096826066,143.10546875,True,1.0551658250307083
+california_housing,clean,1,LightGBM,0.4557376096826066,151.0,True,1.0
+california_housing,clean,1,ToaD w/ penalty,0.4557376096826066,44.1058349609375,True,3.423583299890677
+california_housing,clean,1,ToaD w/o penalty,0.4557376096826066,44.1058349609375,True,3.423583299890677
+california_housing,clean,2,Book recipe,0.4587593572883243,,False,
+california_housing,clean,2,LightGBM,0.4587593572883243,150.98046875,True,1.0
+california_housing,clean,2,ToaD w/ penalty,0.4587593572883243,44.10107421875,True,3.4235100034322787
+california_housing,clean,2,ToaD w/o penalty,0.4587593572883243,44.10107421875,True,3.4235100034322787
+california_housing,clean,3,Book recipe,0.44232775748054654,151.0,True,0.9996119619205298
+california_housing,clean,3,LightGBM,0.44232775748054654,150.94140625,True,1.0
+california_housing,clean,3,ToaD w/ penalty,0.44232775748054654,44.044189453125,True,3.4270447049693744
+california_housing,clean,3,ToaD w/o penalty,0.44232775748054654,44.1807861328125,True,3.4164490825548657
+california_housing,clean,42,Book recipe,0.4445876385465941,,False,
+california_housing,clean,42,LightGBM,0.4445876385465941,151.0,True,1.0
+california_housing,clean,42,ToaD w/ penalty,0.4445876385465941,44.155517578125,True,3.4197311747695744
+california_housing,clean,42,ToaD w/o penalty,0.4445876385465941,44.155517578125,True,3.4197311747695744
+california_housing,label_noise:0.1,0,Book recipe,0.48509934009874145,,False,
+california_housing,label_noise:0.1,0,LightGBM,0.48509934009874145,150.86328125,True,1.0
+california_housing,label_noise:0.1,0,ToaD w/ penalty,0.48509934009874145,44.315673828125,True,3.4042872017496983
+california_housing,label_noise:0.1,0,ToaD w/o penalty,0.48509934009874145,44.315673828125,True,3.4042872017496983
+california_housing,label_noise:0.1,1,Book recipe,0.4899805787500848,,False,
+california_housing,label_noise:0.1,1,LightGBM,0.4899805787500848,150.921875,True,1.0
+california_housing,label_noise:0.1,1,ToaD w/ penalty,0.4899805787500848,43.540283203125,True,3.4662584599166766
+california_housing,label_noise:0.1,1,ToaD w/o penalty,0.4899805787500848,44.3717041015625,True,3.401308966059869
+california_housing,label_noise:0.1,2,Book recipe,0.48645655514920555,,False,
+california_housing,label_noise:0.1,2,LightGBM,0.48645655514920555,151.0,True,1.0
+california_housing,label_noise:0.1,2,ToaD w/ penalty,0.48645655514920555,44.308349609375,True,3.407935554612727
+california_housing,label_noise:0.1,2,ToaD w/o penalty,0.48645655514920555,44.3912353515625,True,3.4015723780637037
+california_housing,label_noise:0.1,3,Book recipe,0.4866956121075363,53.67578125,True,1.260170293282876
+california_housing,label_noise:0.1,3,LightGBM,0.4866956121075363,67.640625,True,1.0
+california_housing,label_noise:0.1,3,ToaD w/ penalty,0.4866956121075363,21.1571044921875,True,3.197064372630814
+california_housing,label_noise:0.1,3,ToaD w/o penalty,0.4866956121075363,21.1571044921875,True,3.197064372630814
+california_housing,label_noise:0.1,42,Book recipe,0.4846319817784525,,False,
+california_housing,label_noise:0.1,42,LightGBM,0.4846319817784525,151.0,True,1.0
+california_housing,label_noise:0.1,42,ToaD w/ penalty,0.4846319817784525,44.296875,True,3.4088183421516756
+california_housing,label_noise:0.1,42,ToaD w/o penalty,0.4846319817784525,44.296875,True,3.4088183421516756
+california_housing,label_noise:0.2,0,Book recipe,0.5294396736679887,64.2734375,True,1.0371946031360155
+california_housing,label_noise:0.2,0,LightGBM,0.5294396736679887,66.6640625,True,1.0
+california_housing,label_noise:0.2,0,ToaD w/ penalty,0.5294396736679887,20.9820556640625,True,3.1771940541641213
+california_housing,label_noise:0.2,0,ToaD w/o penalty,0.5294396736679887,20.9820556640625,True,3.1771940541641213
+california_housing,label_noise:0.2,1,Book recipe,0.5347305298874416,,False,
+california_housing,label_noise:0.2,1,LightGBM,0.5347305298874416,66.4296875,True,1.0
+california_housing,label_noise:0.2,1,ToaD w/ penalty,0.5347305298874416,20.6722412109375,True,3.2134729283660177
+california_housing,label_noise:0.2,1,ToaD w/o penalty,0.5347305298874416,20.822998046875,True,3.1902076420724343
+california_housing,label_noise:0.2,2,Book recipe,0.5400591123812986,,False,
+california_housing,label_noise:0.2,2,LightGBM,0.5400591123812986,151.0,True,1.0
+california_housing,label_noise:0.2,2,ToaD w/ penalty,0.5400591123812986,44.5137939453125,True,3.3922069232182572
+california_housing,label_noise:0.2,2,ToaD w/o penalty,0.5400591123812986,44.5137939453125,True,3.3922069232182572
+california_housing,label_noise:0.2,3,Book recipe,0.539814256873405,13.4296875,True,2.810936591041303
+california_housing,label_noise:0.2,3,LightGBM,0.539814256873405,37.75,True,1.0
+california_housing,label_noise:0.2,3,ToaD w/ penalty,0.539814256873405,12.5126953125,True,3.0169359244517286
+california_housing,label_noise:0.2,3,ToaD w/o penalty,0.539814256873405,12.6968994140625,True,2.9731668156865005
+california_housing,label_noise:0.2,42,Book recipe,0.5367746022157496,,False,
+california_housing,label_noise:0.2,42,LightGBM,0.5367746022157496,150.58984375,True,1.0
+california_housing,label_noise:0.2,42,ToaD w/ penalty,0.5367746022157496,44.2921142578125,True,3.399924484829443
+california_housing,label_noise:0.2,42,ToaD w/o penalty,0.5367746022157496,44.2921142578125,True,3.399924484829443
+california_housing,noise_features,0,Book recipe,0.45489721392839755,38.7890625,True,3.8928499496475326
+california_housing,noise_features,0,LightGBM,0.45489721392839755,151.0,True,1.0
+california_housing,noise_features,0,ToaD w/ penalty,0.45489721392839755,41.6663818359375,True,3.624024773606851
+california_housing,noise_features,0,ToaD w/o penalty,0.45489721392839755,45.9732666015625,True,3.284517528603633
+california_housing,noise_features,1,Book recipe,0.46581764467722686,104.57421875,True,1.4439505434985618
+california_housing,noise_features,1,LightGBM,0.46581764467722686,151.0,True,1.0
+california_housing,noise_features,1,ToaD w/ penalty,0.46581764467722686,41.8223876953125,True,3.610506437367378
+california_housing,noise_features,1,ToaD w/o penalty,0.46581764467722686,45.9803466796875,True,3.2840117768556647
+california_housing,noise_features,2,Book recipe,0.46803439457522933,104.890625,True,1.4395948160286012
+california_housing,noise_features,2,LightGBM,0.46803439457522933,151.0,True,1.0
+california_housing,noise_features,2,ToaD w/ penalty,0.46803439457522933,41.784912109375,True,3.613744588112252
+california_housing,noise_features,2,ToaD w/o penalty,0.46803439457522933,46.0738525390625,True,3.2773469479674753
+california_housing,noise_features,3,Book recipe,0.44847273332378035,106.76171875,True,1.4129011013135269
+california_housing,noise_features,3,LightGBM,0.44847273332378035,150.84375,True,1.0
+california_housing,noise_features,3,ToaD w/ penalty,0.44847273332378035,44.045166015625,True,3.424751536785859
+california_housing,noise_features,3,ToaD w/o penalty,0.44847273332378035,45.9803466796875,True,3.2806135858614014
+california_housing,noise_features,42,Book recipe,0.4597016936436832,75.5,True,2.0
+california_housing,noise_features,42,LightGBM,0.4597016936436832,151.0,True,1.0
+california_housing,noise_features,42,ToaD w/ penalty,0.4597016936436832,43.4520263671875,True,3.4750968510418336
+california_housing,noise_features,42,ToaD w/o penalty,0.4597016936436832,46.0770263671875,True,3.2771212012833044
+california_housing,shift,0,Book recipe,0.835043317489944,0.6875,True,5.818181818181818
+california_housing,shift,0,LightGBM,0.835043317489944,4.0,True,1.0
+california_housing,shift,0,ToaD w/ penalty,0.835043317489944,1.3841552734375,True,2.8898491930505337
+california_housing,shift,0,ToaD w/o penalty,0.835043317489944,1.4991455078125,True,2.6681866297532775
+california_housing,shift,1,Book recipe,0.8368598231664205,0.5390625,True,7.420289855072464
+california_housing,shift,1,LightGBM,0.8368598231664205,4.0,True,1.0
+california_housing,shift,1,ToaD w/ penalty,0.8368598231664205,1.404296875,True,2.8484005563282335
+california_housing,shift,1,ToaD w/o penalty,0.8368598231664205,1.4842529296875,True,2.6949584669791924
+california_housing,shift,2,Book recipe,0.8460237505335044,0.84375,True,4.7407407407407405
+california_housing,shift,2,LightGBM,0.8460237505335044,4.0,True,1.0
+california_housing,shift,2,ToaD w/ penalty,0.8460237505335044,1.372802734375,True,2.9137471100835852
+california_housing,shift,2,ToaD w/o penalty,0.8460237505335044,1.515380859375,True,2.639600451103593
+california_housing,shift,3,Book recipe,0.8344740144941629,0.75,True,5.333333333333333
+california_housing,shift,3,LightGBM,0.8344740144941629,4.0,True,1.0
+california_housing,shift,3,ToaD w/ penalty,0.8344740144941629,1.374267578125,True,2.910641321726772
+california_housing,shift,3,ToaD w/o penalty,0.8344740144941629,1.49951171875,True,2.6675350048844026
+california_housing,shift,42,Book recipe,0.8464474318569767,0.75,True,5.333333333333333
+california_housing,shift,42,LightGBM,0.8464474318569767,4.0,True,1.0
+california_housing,shift,42,ToaD w/ penalty,0.8464474318569767,1.3656005859375,True,2.9291141503530884
+california_housing,shift,42,ToaD w/o penalty,0.8464474318569767,1.48876953125,True,2.6867825516562807
+california_housing,shift (same region),0,Book recipe,0.45449342645076296,,False,
+california_housing,shift (same region),0,LightGBM,0.45449342645076296,145.82421875,True,1.0
+california_housing,shift (same region),0,ToaD w/ penalty,0.45449342645076296,42.6102294921875,True,3.422281937644494
+california_housing,shift (same region),0,ToaD w/o penalty,0.45449342645076296,42.6102294921875,True,3.422281937644494
+california_housing,shift (same region),1,Book recipe,0.46181643580796683,,False,
+california_housing,shift (same region),1,LightGBM,0.46181643580796683,145.47265625,True,1.0
+california_housing,shift (same region),1,ToaD w/ penalty,0.46181643580796683,41.3548583984375,True,3.5176678601684284
+california_housing,shift (same region),1,ToaD w/o penalty,0.46181643580796683,42.4554443359375,True,3.4264782414928336
+california_housing,shift (same region),2,Book recipe,0.4537796236848156,89.0078125,True,1.6416220486263495
+california_housing,shift (same region),2,LightGBM,0.4537796236848156,146.1171875,True,1.0
+california_housing,shift (same region),2,ToaD w/ penalty,0.4537796236848156,41.98779296875,True,3.479992092195695
+california_housing,shift (same region),2,ToaD w/o penalty,0.4537796236848156,42.6898193359375,True,3.4227642508900105
+california_housing,shift (same region),3,Book recipe,0.438586902118429,,False,
+california_housing,shift (same region),3,LightGBM,0.438586902118429,145.82421875,True,1.0
+california_housing,shift (same region),3,ToaD w/ penalty,0.438586902118429,41.51416015625,True,3.5126380541278035
+california_housing,shift (same region),3,ToaD w/o penalty,0.438586902118429,42.60693359375,True,3.4225466714035226
+california_housing,shift (same region),42,Book recipe,0.4632937912779187,,False,
+california_housing,shift (same region),42,LightGBM,0.4632937912779187,148.03125,True,1.0
+california_housing,shift (same region),42,ToaD w/ penalty,0.4632937912779187,42.128173828125,True,3.5138302126253933
+california_housing,shift (same region),42,ToaD w/o penalty,0.4632937912779187,43.2177734375,True,3.4252400858660037
+california_housing,subset:0.01,0,Book recipe,0.7398784441424014,0.8046875,True,4.121359223300971
+california_housing,subset:0.01,0,LightGBM,0.7398784441424014,3.31640625,True,1.0
+california_housing,subset:0.01,0,ToaD w/ penalty,0.7398784441424014,1.1341552734375,True,2.9241201162415242
+california_housing,subset:0.01,0,ToaD w/o penalty,0.7398784441424014,1.1341552734375,True,2.9241201162415242
+california_housing,subset:0.01,1,Book recipe,0.7347176427828617,5.20703125,True,1.1732933233308327
+california_housing,subset:0.01,1,LightGBM,0.7347176427828617,6.109375,True,1.0
+california_housing,subset:0.01,1,ToaD w/ penalty,0.7347176427828617,1.9864501953125,True,3.0755238739015547
+california_housing,subset:0.01,1,ToaD w/o penalty,0.7347176427828617,1.9864501953125,True,3.0755238739015547
+california_housing,subset:0.01,2,Book recipe,0.7559701721205053,,False,
+california_housing,subset:0.01,2,LightGBM,0.7559701721205053,6.5,True,1.0
+california_housing,subset:0.01,2,ToaD w/ penalty,0.7559701721205053,2.155029296875,True,3.01620029455081
+california_housing,subset:0.01,2,ToaD w/o penalty,0.7559701721205053,2.155029296875,True,3.01620029455081
+california_housing,subset:0.01,3,Book recipe,0.7386851419776003,,False,
+california_housing,subset:0.01,3,LightGBM,0.7386851419776003,3.35546875,True,1.0
+california_housing,subset:0.01,3,ToaD w/ penalty,0.7386851419776003,1.1461181640625,True,2.927681329215039
+california_housing,subset:0.01,3,ToaD w/o penalty,0.7386851419776003,1.1461181640625,True,2.927681329215039
+california_housing,subset:0.01,42,Book recipe,0.7341009243350467,1.140625,True,5.527397260273973
+california_housing,subset:0.01,42,LightGBM,0.7341009243350467,6.3046875,True,1.0
+california_housing,subset:0.01,42,ToaD w/ penalty,0.7341009243350467,2.04443359375,True,3.083830905182708
+california_housing,subset:0.01,42,ToaD w/o penalty,0.7341009243350467,2.04443359375,True,3.083830905182708
+california_housing,subset:0.1,0,Book recipe,0.5532369871073307,,False,
+california_housing,subset:0.1,0,LightGBM,0.5532369871073307,48.48046875,True,1.0
+california_housing,subset:0.1,0,ToaD w/ penalty,0.5532369871073307,14.9283447265625,True,3.24754483085704
+california_housing,subset:0.1,0,ToaD w/o penalty,0.5532369871073307,15.3402099609375,True,3.1603523598080643
+california_housing,subset:0.1,1,Book recipe,0.5528367830853952,30.08203125,True,1.6155044799376703
+california_housing,subset:0.1,1,LightGBM,0.5528367830853952,48.59765625,True,1.0
+california_housing,subset:0.1,1,ToaD w/ penalty,0.5528367830853952,15.0911865234375,True,3.2202674173117525
+california_housing,subset:0.1,1,ToaD w/o penalty,0.5528367830853952,15.2467041015625,True,3.187420436986093
+california_housing,subset:0.1,2,Book recipe,0.5430574743656599,,False,
+california_housing,subset:0.1,2,LightGBM,0.5430574743656599,49.6328125,True,1.0
+california_housing,subset:0.1,2,ToaD w/ penalty,0.5430574743656599,15.740478515625,True,3.1531959114668155
+california_housing,subset:0.1,2,ToaD w/o penalty,0.5430574743656599,15.740478515625,True,3.1531959114668155
+california_housing,subset:0.1,3,Book recipe,0.5439292410536498,17.20703125,True,0.8946651532349603
+california_housing,subset:0.1,3,LightGBM,0.5439292410536498,15.39453125,True,1.0
+california_housing,subset:0.1,3,ToaD w/ penalty,0.5439292410536498,5.1402587890625,True,2.9948942031394714
+california_housing,subset:0.1,3,ToaD w/o penalty,0.5439292410536498,5.249755859375,True,2.9324280332976795
+california_housing,subset:0.1,42,Book recipe,0.550099863215418,,False,
+california_housing,subset:0.1,42,LightGBM,0.550099863215418,50.74609375,True,1.0
+california_housing,subset:0.1,42,ToaD w/ penalty,0.550099863215418,14.424560546875,True,3.518033952236684
+california_housing,subset:0.1,42,ToaD w/o penalty,0.550099863215418,16.09130859375,True,3.1536337429828554
+covtype,clean,0,Book recipe,0.135781520270561,37.59375,True,4.016625103906899
+covtype,clean,0,LightGBM,0.135781520270561,151.0,True,1.0
+covtype,clean,0,ToaD w/ penalty,0.135781520270561,41.970947265625,True,3.597726757138785
+covtype,clean,0,ToaD w/o penalty,0.135781520270561,43.25244140625,True,3.491132409884738
+covtype,clean,1,Book recipe,0.13263512990198187,37.73046875,True,4.0020706077233665
+covtype,clean,1,LightGBM,0.13263512990198187,151.0,True,1.0
+covtype,clean,1,ToaD w/ penalty,0.13263512990198187,42.048095703125,True,3.591125768598784
+covtype,clean,1,ToaD w/o penalty,0.13263512990198187,43.326171875,True,3.485191362755263
+covtype,clean,2,Book recipe,0.1330610225209332,37.75,True,4.0
+covtype,clean,2,LightGBM,0.1330610225209332,151.0,True,1.0
+covtype,clean,2,ToaD w/ penalty,0.1330610225209332,43.1517333984375,True,3.4992800545404656
+covtype,clean,2,ToaD w/o penalty,0.1330610225209332,43.3590087890625,True,3.4825519359679276
+covtype,clean,3,Book recipe,0.13240914606335466,37.75,True,4.0
+covtype,clean,3,LightGBM,0.13240914606335466,151.0,True,1.0
+covtype,clean,3,ToaD w/ penalty,0.13240914606335466,42.0250244140625,True,3.593097258248637
+covtype,clean,3,ToaD w/o penalty,0.13240914606335466,43.270263671875,True,3.489694473439219
+covtype,clean,42,Book recipe,0.13358252368699605,37.75,True,4.0
+covtype,clean,42,LightGBM,0.13358252368699605,151.0,True,1.0
+covtype,clean,42,ToaD w/ penalty,0.13358252368699605,41.9476318359375,True,3.5997264539409546
+covtype,clean,42,ToaD w/o penalty,0.13358252368699605,43.404541015625,True,3.478898669741542
+covtype,label_noise:0.1,0,Book recipe,0.1349384267187594,37.75,True,4.0
+covtype,label_noise:0.1,0,LightGBM,0.1349384267187594,151.0,True,1.0
+covtype,label_noise:0.1,0,ToaD w/ penalty,0.1349384267187594,41.492919921875,True,3.639175075755347
+covtype,label_noise:0.1,0,ToaD w/o penalty,0.1349384267187594,43.725341796875,True,3.453374949050525
+covtype,label_noise:0.1,1,Book recipe,0.13314793938194366,37.6328125,True,4.0124558854058545
+covtype,label_noise:0.1,1,LightGBM,0.13314793938194366,151.0,True,1.0
+covtype,label_noise:0.1,1,ToaD w/ penalty,0.13314793938194366,41.99560546875,True,3.5956143104631018
+covtype,label_noise:0.1,1,ToaD w/o penalty,0.13314793938194366,43.838134765625,True,3.4444896163420786
+covtype,label_noise:0.1,2,Book recipe,0.13674629742777725,37.75,True,4.0
+covtype,label_noise:0.1,2,LightGBM,0.13674629742777725,151.0,True,1.0
+covtype,label_noise:0.1,2,ToaD w/ penalty,0.13674629742777725,41.552734375,True,3.633936545240893
+covtype,label_noise:0.1,2,ToaD w/o penalty,0.13674629742777725,43.7412109375,True,3.452122078096046
+covtype,label_noise:0.1,3,Book recipe,0.13408664148085678,37.7109375,True,4.004143360265175
+covtype,label_noise:0.1,3,LightGBM,0.13408664148085678,151.0,True,1.0
+covtype,label_noise:0.1,3,ToaD w/ penalty,0.13408664148085678,41.5289306640625,True,3.63601945885569
+covtype,label_noise:0.1,3,ToaD w/o penalty,0.13408664148085678,43.61279296875,True,3.4622868594587937
+covtype,label_noise:0.1,42,Book recipe,0.13235699594674835,37.75,True,4.0
+covtype,label_noise:0.1,42,LightGBM,0.13235699594674835,151.0,True,1.0
+covtype,label_noise:0.1,42,ToaD w/ penalty,0.13235699594674835,41.5924072265625,True,3.6304703206398123
+covtype,label_noise:0.1,42,ToaD w/o penalty,0.13235699594674835,43.859130859375,True,3.4428406820041526
+covtype,label_noise:0.2,0,Book recipe,0.1402490469264993,37.69140625,True,4.000518188413307
+covtype,label_noise:0.2,0,LightGBM,0.1402490469264993,150.78515625,True,1.0
+covtype,label_noise:0.2,0,ToaD w/ penalty,0.1402490469264993,40.9801025390625,True,3.679472400203748
+covtype,label_noise:0.2,0,ToaD w/o penalty,0.1402490469264993,44.0321044921875,True,3.424436737443549
+covtype,label_noise:0.2,1,Book recipe,0.13771976627109456,37.75,True,3.9927566225165565
+covtype,label_noise:0.2,1,LightGBM,0.13771976627109456,150.7265625,True,1.0
+covtype,label_noise:0.2,1,ToaD w/ penalty,0.13771976627109456,40.8055419921875,True,3.693776755345086
+covtype,label_noise:0.2,1,ToaD w/o penalty,0.13771976627109456,44.1865234375,True,3.411143280217473
+covtype,label_noise:0.2,2,Book recipe,0.13846725127578463,37.75,True,4.0
+covtype,label_noise:0.2,2,LightGBM,0.13846725127578463,151.0,True,1.0
+covtype,label_noise:0.2,2,ToaD w/ penalty,0.13846725127578463,44.208740234375,True,3.41561417944654
+covtype,label_noise:0.2,2,ToaD w/o penalty,0.13846725127578463,44.208740234375,True,3.41561417944654
+covtype,label_noise:0.2,3,Book recipe,0.13708527318571812,37.61328125,True,4.0145394121923355
+covtype,label_noise:0.2,3,LightGBM,0.13708527318571812,151.0,True,1.0
+covtype,label_noise:0.2,3,ToaD w/ penalty,0.13708527318571812,40.9093017578125,True,3.6910920869277204
+covtype,label_noise:0.2,3,ToaD w/o penalty,0.13708527318571812,44.167724609375,True,3.4187860329112105
+covtype,label_noise:0.2,42,Book recipe,0.13851940139239088,37.75,True,3.9974130794701987
+covtype,label_noise:0.2,42,LightGBM,0.13851940139239088,150.90234375,True,1.0
+covtype,label_noise:0.2,42,ToaD w/ penalty,0.13851940139239088,41.0684814453125,True,3.6744076829561902
+covtype,label_noise:0.2,42,ToaD w/o penalty,0.13851940139239088,44.34130859375,True,3.4032000528570325
+covtype,noise_features,0,Book recipe,0.1344777673554039,37.75,True,4.0
+covtype,noise_features,0,LightGBM,0.1344777673554039,151.0,True,1.0
+covtype,noise_features,0,ToaD w/ penalty,0.1344777673554039,41.974609375,True,3.597412870503932
+covtype,noise_features,0,ToaD w/o penalty,0.1344777673554039,43.41455078125,True,3.478096566306389
+covtype,noise_features,1,Book recipe,0.1344082338665955,37.75,True,4.0
+covtype,noise_features,1,LightGBM,0.1344082338665955,151.0,True,1.0
+covtype,noise_features,1,ToaD w/ penalty,0.1344082338665955,41.886474609375,True,3.6049823101179133
+covtype,noise_features,1,ToaD w/o penalty,0.1344082338665955,43.588623046875,True,3.4642066999367085
+covtype,noise_features,2,Book recipe,0.13390411607273478,37.73046875,True,4.0020706077233665
+covtype,noise_features,2,LightGBM,0.13390411607273478,151.0,True,1.0
+covtype,noise_features,2,ToaD w/ penalty,0.13390411607273478,43.1553955078125,True,3.498983110296468
+covtype,noise_features,2,ToaD w/o penalty,0.13390411607273478,43.5743408203125,True,3.4653421522239123
+covtype,noise_features,3,Book recipe,0.13314793938194366,37.75,True,4.0
+covtype,noise_features,3,LightGBM,0.13314793938194366,151.0,True,1.0
+covtype,noise_features,3,ToaD w/ penalty,0.13314793938194366,42.028564453125,True,3.5927946139681324
+covtype,noise_features,3,ToaD w/o penalty,0.13314793938194366,43.3079833984375,True,3.4866550725944885
+covtype,noise_features,42,Book recipe,0.1326438215880829,37.75,True,4.0
+covtype,noise_features,42,LightGBM,0.1326438215880829,151.0,True,1.0
+covtype,noise_features,42,ToaD w/ penalty,0.1326438215880829,41.95361328125,True,3.5992132307584876
+covtype,noise_features,42,ToaD w/o penalty,0.1326438215880829,43.5689697265625,True,3.4657693525385453
+covtype,shift,0,Book recipe,0.3437740814202392,0.09375,True,10.666666666666666
+covtype,shift,0,LightGBM,0.3437740814202392,1.0,True,1.0
+covtype,shift,0,ToaD w/ penalty,0.3437740814202392,0.4007568359375,True,2.495278708498325
+covtype,shift,0,ToaD w/o penalty,0.3437740814202392,0.417236328125,True,2.3967232299590404
+covtype,shift,1,Book recipe,0.3423657886948801,0.09375,True,10.666666666666666
+covtype,shift,1,LightGBM,0.3423657886948801,1.0,True,1.0
+covtype,shift,1,ToaD w/ penalty,0.3423657886948801,0.4193115234375,True,2.3848617176128095
+covtype,shift,1,ToaD w/o penalty,0.3423657886948801,0.4288330078125,True,2.331910048391688
+covtype,shift,2,Book recipe,0.34364551783817804,0.09375,True,10.666666666666666
+covtype,shift,2,LightGBM,0.34364551783817804,1.0,True,1.0
+covtype,shift,2,ToaD w/ penalty,0.34364551783817804,0.41845703125,True,2.3897316219369893
+covtype,shift,2,ToaD w/o penalty,0.34364551783817804,0.423583984375,True,2.360806916426513
+covtype,shift,3,Book recipe,0.3430463563073032,0.09375,True,10.666666666666666
+covtype,shift,3,LightGBM,0.3430463563073032,1.0,True,1.0
+covtype,shift,3,ToaD w/ penalty,0.3430463563073032,0.4033203125,True,2.4794188861985473
+covtype,shift,3,ToaD w/o penalty,0.3430463563073032,0.41748046875,True,2.3953216374269006
+covtype,shift,42,Book recipe,0.3458325645303759,0.09375,True,10.666666666666666
+covtype,shift,42,LightGBM,0.3458325645303759,1.0,True,1.0
+covtype,shift,42,ToaD w/ penalty,0.3458325645303759,0.416259765625,True,2.4023460410557185
+covtype,shift,42,ToaD w/o penalty,0.3458325645303759,0.4197998046875,True,2.382087816225647
+covtype,shift (same region),0,Book recipe,0.08818339200184662,37.75,True,4.0
+covtype,shift (same region),0,LightGBM,0.08818339200184662,151.0,True,1.0
+covtype,shift (same region),0,ToaD w/ penalty,0.08818339200184662,41.983642578125,True,3.596638850928968
+covtype,shift (same region),0,ToaD w/o penalty,0.08818339200184662,43.736572265625,True,3.4524882078763013
+covtype,shift (same region),1,Book recipe,0.09000959913991706,37.75,True,4.0
+covtype,shift (same region),1,LightGBM,0.09000959913991706,151.0,True,1.0
+covtype,shift (same region),1,ToaD w/ penalty,0.09000959913991706,43.2889404296875,True,3.4881888653584228
+covtype,shift (same region),1,ToaD w/o penalty,0.09000959913991706,43.657470703125,True,3.4587436598609784
+covtype,shift (same region),2,Book recipe,0.09035658051384461,37.75,True,4.0
+covtype,shift (same region),2,LightGBM,0.09035658051384461,151.0,True,1.0
+covtype,shift (same region),2,ToaD w/ penalty,0.09035658051384461,41.978515625,True,3.5970781184571723
+covtype,shift (same region),2,ToaD w/o penalty,0.09035658051384461,43.746826171875,True,3.4516789722468704
+covtype,shift (same region),3,Book recipe,0.08893848009650182,37.75,True,4.0
+covtype,shift (same region),3,LightGBM,0.08893848009650182,151.0,True,1.0
+covtype,shift (same region),3,ToaD w/ penalty,0.08893848009650182,42.001220703125,True,3.595133604980324
+covtype,shift (same region),3,ToaD w/o penalty,0.08893848009650182,43.7288818359375,True,3.4530953836533818
+covtype,shift (same region),42,Book recipe,0.09136039886039886,37.75,True,4.0
+covtype,shift (same region),42,LightGBM,0.09136039886039886,151.0,True,1.0
+covtype,shift (same region),42,ToaD w/ penalty,0.09136039886039886,41.8148193359375,True,3.611159928418582
+covtype,shift (same region),42,ToaD w/o penalty,0.09136039886039886,43.8101806640625,True,3.4466874528062683
+covtype,subset:0.01,0,Book recipe,0.1894526819445281,,False,
+covtype,subset:0.01,0,LightGBM,0.1894526819445281,144.65234375,True,1.0
+covtype,subset:0.01,0,ToaD w/ penalty,0.1894526819445281,42.44580078125,True,3.407930610038077
+covtype,subset:0.01,0,ToaD w/o penalty,0.1894526819445281,42.44580078125,True,3.407930610038077
+covtype,subset:0.01,1,Book recipe,0.18868781356763595,,False,
+covtype,subset:0.01,1,LightGBM,0.18868781356763595,141.80078125,True,1.0
+covtype,subset:0.01,1,ToaD w/ penalty,0.18868781356763595,41.480224609375,True,3.4185152704778607
+covtype,subset:0.01,1,ToaD w/o penalty,0.18868781356763595,41.480224609375,True,3.4185152704778607
+covtype,subset:0.01,2,Book recipe,0.19733604123817802,,False,
+covtype,subset:0.01,2,LightGBM,0.19733604123817802,147.4453125,True,1.0
+covtype,subset:0.01,2,ToaD w/ penalty,0.19733604123817802,43.078125,True,3.4227421109902068
+covtype,subset:0.01,2,ToaD w/o penalty,0.19733604123817802,43.078125,True,3.4227421109902068
+covtype,subset:0.01,3,Book recipe,0.1925382305103999,,False,
+covtype,subset:0.01,3,LightGBM,0.1925382305103999,143.59765625,True,1.0
+covtype,subset:0.01,3,ToaD w/ penalty,0.1925382305103999,41.822021484375,True,3.4335417359882783
+covtype,subset:0.01,3,ToaD w/o penalty,0.1925382305103999,41.822021484375,True,3.4335417359882783
+covtype,subset:0.01,42,Book recipe,0.1912866277118491,,False,
+covtype,subset:0.01,42,LightGBM,0.1912866277118491,143.6953125,True,1.0
+covtype,subset:0.01,42,ToaD w/ penalty,0.1912866277118491,42.1328125,True,3.4105321713332097
+covtype,subset:0.01,42,ToaD w/o penalty,0.1912866277118491,42.1328125,True,3.4105321713332097
+covtype,subset:0.1,0,Book recipe,0.13863239331170452,37.75,True,4.0
+covtype,subset:0.1,0,LightGBM,0.13863239331170452,151.0,True,1.0
+covtype,subset:0.1,0,ToaD w/ penalty,0.13863239331170452,43.8466796875,True,3.4438183478473907
+covtype,subset:0.1,0,ToaD w/o penalty,0.13863239331170452,43.8466796875,True,3.4438183478473907
+covtype,subset:0.1,1,Book recipe,0.1373807905131537,52.5234375,True,2.874907035549606
+covtype,subset:0.1,1,LightGBM,0.1373807905131537,151.0,True,1.0
+covtype,subset:0.1,1,ToaD w/ penalty,0.1373807905131537,43.7957763671875,True,3.4478210577660096
+covtype,subset:0.1,1,ToaD w/o penalty,0.1373807905131537,43.7957763671875,True,3.4478210577660096
+covtype,subset:0.1,2,Book recipe,0.141109523850503,37.75,True,4.0
+covtype,subset:0.1,2,LightGBM,0.141109523850503,151.0,True,1.0
+covtype,subset:0.1,2,ToaD w/ penalty,0.141109523850503,43.6895751953125,True,3.45620206479373
+covtype,subset:0.1,2,ToaD w/o penalty,0.141109523850503,43.6895751953125,True,3.45620206479373
+covtype,subset:0.1,3,Book recipe,0.14279571095410618,37.75,True,3.9968956953642385
+covtype,subset:0.1,3,LightGBM,0.14279571095410618,150.8828125,True,1.0
+covtype,subset:0.1,3,ToaD w/ penalty,0.14279571095410618,43.711181640625,True,3.4518127132891347
+covtype,subset:0.1,3,ToaD w/o penalty,0.14279571095410618,43.711181640625,True,3.4518127132891347
+covtype,subset:0.1,42,Book recipe,0.1405793309983391,37.75,True,3.997930463576159
+covtype,subset:0.1,42,LightGBM,0.1405793309983391,150.921875,True,1.0
+covtype,subset:0.1,42,ToaD w/ penalty,0.1405793309983391,43.77294921875,True,3.447834283355829
+covtype,subset:0.1,42,ToaD w/o penalty,0.1405793309983391,43.77294921875,True,3.447834283355829

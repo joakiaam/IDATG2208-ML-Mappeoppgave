@@ -1,0 +1,97 @@
+dataset,budget_kb,kind,target,comparison,mean,ci95,p,n,value
+california_housing,4.0,noise,common top-k,Book recipe − LightGBM,0.3303745900034122,0.06624613556575638,0.00015770951138245558,5,increase
+california_housing,4.0,noise,other k (control),Book recipe − LightGBM,0.2909265892878478,0.14405368760201048,0.004968881667873408,5,increase
+california_housing,4.0,noise,own top-k,Book recipe − LightGBM,0.5533259969764599,0.13377244418716547,0.0003281689334552987,5,increase
+california_housing,4.0,shift,common top-k,Book recipe − LightGBM,0.22944951161044305,0.05584776701613262,0.00033693006676563294,5,increase
+california_housing,4.0,shift,other k (control),Book recipe − LightGBM,0.21686414568765314,0.07960442237819988,0.0016375968159741921,5,increase
+california_housing,4.0,shift,own top-k,Book recipe − LightGBM,0.4137372275197496,0.07941052057440615,0.0001327692414327786,5,increase
+california_housing,64.0,noise,common top-k,Book recipe − LightGBM,0.12145013082835257,0.0908156851193788,0.020599790657431335,5,increase
+california_housing,64.0,noise,other k (control),Book recipe − LightGBM,0.2541473382066047,0.18404673334593133,0.01855526113408297,5,increase
+california_housing,64.0,noise,own top-k,Book recipe − LightGBM,0.3225223126058248,0.20111085170789056,0.011224202305498877,5,increase
+california_housing,64.0,shift,common top-k,Book recipe − LightGBM,0.2978561913997997,0.18678734611789288,0.01144508359532536,5,increase
+california_housing,64.0,shift,other k (control),Book recipe − LightGBM,0.123042179541395,0.09485318791773285,0.022726472102035156,5,increase
+california_housing,64.0,shift,own top-k,Book recipe − LightGBM,0.6713068216008454,0.39892468612380216,0.009502895670775452,5,increase
+covtype,4.0,noise,common top-k,Book recipe − LightGBM,0.03268762424378029,0.004599153769866327,3.890219786001143e-05,5,increase
+covtype,4.0,noise,other k (control),Book recipe − LightGBM,0.006276372669667152,0.00496618565512765,0.024695759906986664,5,increase
+covtype,4.0,noise,own top-k,Book recipe − LightGBM,0.03236061031126563,0.00505682688602646,5.895548286543138e-05,5,increase
+covtype,4.0,shift,common top-k,Book recipe − LightGBM,0.022763611954940914,0.011557814672046507,0.005440273544322519,5,increase
+covtype,4.0,shift,other k (control),Book recipe − LightGBM,0.012712810053670438,0.010498946234983424,0.028254981001622565,5,increase
+covtype,4.0,shift,own top-k,Book recipe − LightGBM,0.03505761469153121,0.0126917386685001,0.0015540333858177027,5,increase
+covtype,64.0,noise,common top-k,Book recipe − LightGBM,0.08228358992452862,0.009528528461141586,1.794838554748117e-05,5,increase
+covtype,64.0,noise,other k (control),Book recipe − LightGBM,0.02476987111635098,0.04579531445101964,0.20757533063698866,5,increase
+covtype,64.0,noise,own top-k,Book recipe − LightGBM,0.08330938099704828,0.011022340618224543,3.047672746081342e-05,5,increase
+covtype,64.0,shift,common top-k,Book recipe − LightGBM,0.06961782398044802,0.028712151998350022,0.002536562402399028,5,increase
+covtype,64.0,shift,other k (control),Book recipe − LightGBM,0.04083658195858396,0.08462993000458204,0.25138458786215867,5,increase
+covtype,64.0,shift,own top-k,Book recipe − LightGBM,0.06961782398044802,0.028712151998350022,0.002536562402399028,5,increase
+california_housing,4.0,noise,common top-k,Book recipe − LightGBM,0.24545582808905236,0.06492211343002191,0.00046563210443947205,5,error
+california_housing,4.0,noise,other k (control),Book recipe − LightGBM,0.206007827373488,0.14635236854016154,0.01742078998656668,5,error
+california_housing,4.0,noise,own top-k,Book recipe − LightGBM,0.4684072350620999,0.13089670298691428,0.0005762876536321446,5,error
+california_housing,4.0,shift,common top-k,Book recipe − LightGBM,0.14453074969608326,0.05032324121842184,0.0013403347516649418,5,error
+california_housing,4.0,shift,other k (control),Book recipe − LightGBM,0.13194538377329335,0.08122891393525043,0.01074038924413891,5,error
+california_housing,4.0,shift,own top-k,Book recipe − LightGBM,0.32881846560538974,0.07488727359943177,0.00025987694274438465,5,error
+california_housing,64.0,noise,common top-k,Book recipe − LightGBM,0.10312898582296941,0.0856136014084928,0.028716142025671083,5,error
+california_housing,64.0,noise,other k (control),Book recipe − LightGBM,0.23582619320122147,0.1824599154444522,0.02299244112492369,5,error
+california_housing,64.0,noise,own top-k,Book recipe − LightGBM,0.30420116760044164,0.19609344927184105,0.012574630623503166,5,error
+california_housing,64.0,shift,common top-k,Book recipe − LightGBM,0.2795350463944165,0.18188952506157316,0.012981576567052724,5,error
+california_housing,64.0,shift,other k (control),Book recipe − LightGBM,0.10472103453601182,0.09596905748526574,0.03879404856148085,5,error
+california_housing,64.0,shift,own top-k,Book recipe − LightGBM,0.6529856765954625,0.40081140221532924,0.01063174724401947,5,error
+covtype,4.0,noise,common top-k,Book recipe − LightGBM,-0.0084920354896173,0.004013304211014211,0.004193744913483095,5,error
+covtype,4.0,noise,other k (control),Book recipe − LightGBM,-0.03490328706373044,0.005786894991336913,7.451733026838152e-05,5,error
+covtype,4.0,noise,own top-k,Book recipe − LightGBM,-0.008819049422131964,0.004393396233594572,0.005079330422025377,5,error
+covtype,4.0,shift,common top-k,Book recipe − LightGBM,-0.01841604777845668,0.012280899712595494,0.01410550860060687,5,error
+covtype,4.0,shift,other k (control),Book recipe − LightGBM,-0.02846684967972716,0.010930052714287037,0.0019403899053622073,5,error
+covtype,4.0,shift,own top-k,Book recipe − LightGBM,-0.006122045041866387,0.013463009494249332,0.2753460506602866,5,error
+covtype,64.0,noise,common top-k,Book recipe − LightGBM,0.012748379990189584,0.008745200916210873,0.01550917212598673,5,error
+covtype,64.0,noise,other k (control),Book recipe − LightGBM,-0.04476533881798806,0.046161994895165634,0.054519757004340516,5,error
+covtype,64.0,noise,own top-k,Book recipe − LightGBM,0.013774171062709239,0.010318727453658137,0.020722808250489347,5,error
+covtype,64.0,shift,common top-k,Book recipe − LightGBM,8.261404610897527e-05,0.02932176436785083,0.9941331010071653,5,error
+covtype,64.0,shift,other k (control),Book recipe − LightGBM,-0.028698627975755082,0.08518092456263887,0.40252800239170566,5,error
+covtype,64.0,shift,own top-k,Book recipe − LightGBM,8.261404610897527e-05,0.02932176436785083,0.9941331010071653,5,error
+california_housing,4.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.19989452933860752,0.05004163252935028,0.00037595679771224705,5,increase
+california_housing,4.0,noise,other k (control),Book recipe − ToaD w/ penalty,0.2000284876551821,0.09734698167395572,0.00466674025984879,5,increase
+california_housing,4.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.40978644149050697,0.10363439014076234,0.0003911399118033517,5,increase
+california_housing,4.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.1747614569023272,0.05054319922450146,0.0006580860638963925,5,increase
+california_housing,4.0,shift,other k (control),Book recipe − ToaD w/ penalty,0.1210259997513646,0.04353904929579617,0.0015173500884265072,5,increase
+california_housing,4.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.3840821167361691,0.09679635136275679,0.00038587620329934226,5,increase
+california_housing,64.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.02713884964939508,0.10816341101426336,0.5243978036145093,5,increase
+california_housing,64.0,noise,other k (control),Book recipe − ToaD w/ penalty,0.04028455313138298,0.16112937517593262,0.525794656925959,5,increase
+california_housing,64.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.08842777050448469,0.23476258851450593,0.35468504893734404,5,increase
+california_housing,64.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.03627300034432671,0.2309561633693961,0.6852974824880258,5,increase
+california_housing,64.0,shift,other k (control),Book recipe − ToaD w/ penalty,-0.010288059237222036,0.09217818295754514,0.7721247497552705,5,increase
+california_housing,64.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.03707724163395314,0.3432844852401357,0.7792090929103082,5,increase
+covtype,4.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.006283830882163116,0.0029794308943985504,0.004244058867416136,5,increase
+covtype,4.0,noise,other k (control),Book recipe − ToaD w/ penalty,0.004332074042838818,0.005544995274368349,0.09590442378778653,5,increase
+covtype,4.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.006388819565759934,0.003123980654403478,0.00474771457268761,5,increase
+covtype,4.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.003158266137707294,0.015348096422020795,0.5983489316068059,5,increase
+covtype,4.0,shift,other k (control),Book recipe − ToaD w/ penalty,0.009171306535402112,0.012027017145531138,0.10166190406821647,5,increase
+covtype,4.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.003158266137707294,0.015348096422020795,0.5983489316068059,5,increase
+covtype,64.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.03010937755479634,0.00996221478287369,0.0011035029277203063,5,increase
+covtype,64.0,noise,other k (control),Book recipe − ToaD w/ penalty,0.0009471929869854206,0.0647135070938358,0.969531960428968,5,increase
+covtype,64.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.029935543832775406,0.009381513294936871,0.0008964408163157065,5,increase
+covtype,64.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.020730962195468272,0.0225728931156781,0.06331285091045152,5,increase
+covtype,64.0,shift,other k (control),Book recipe − ToaD w/ penalty,-0.0047451442733836505,0.12435627627633904,0.9207282662603298,5,increase
+covtype,64.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.020730962195468272,0.0225728931156781,0.06331285091045152,5,increase
+california_housing,4.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.1814577835284711,0.04612392896249617,0.0003989441908348754,5,error
+california_housing,4.0,noise,other k (control),Book recipe − ToaD w/ penalty,0.18159174184504567,0.10299087044187451,0.008070746440138396,5,error
+california_housing,4.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.3913496956803705,0.09966352526746841,0.0004018882803148226,5,error
+california_housing,4.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.15632471109219076,0.05119071888266374,0.0010607424619867548,5,error
+california_housing,4.0,shift,other k (control),Book recipe − ToaD w/ penalty,0.1025892539412282,0.04821277726086165,0.004108874490634054,5,error
+california_housing,4.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.36564537092603266,0.0948615050341023,0.0004319648273948011,5,error
+california_housing,64.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.04719283931518135,0.10579480894657278,0.28324167188245963,5,error
+california_housing,64.0,noise,other k (control),Book recipe − ToaD w/ penalty,0.060338542797169215,0.16029873704421504,0.35497627296436385,5,error
+california_housing,64.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.10848176017027096,0.2326622192570516,0.2651494968763771,5,error
+california_housing,64.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.056326990010112966,0.22907218987383837,0.5322820027748547,5,error
+california_housing,64.0,shift,other k (control),Book recipe − ToaD w/ penalty,0.009765930428564195,0.09140772469321398,0.7815113409949705,5,error
+california_housing,64.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.057131231299739446,0.3481921800379791,0.6723415319946053,5,error
+covtype,4.0,noise,common top-k,Book recipe − ToaD w/ penalty,-0.001158317771486106,0.0021751162526537715,0.21334132990034346,5,error
+covtype,4.0,noise,other k (control),Book recipe − ToaD w/ penalty,-0.003110074610810404,0.007443265138599871,0.3105320875174313,5,error
+covtype,4.0,noise,own top-k,Book recipe − ToaD w/ penalty,-0.0010533290878892876,0.0023070922741758666,0.273702723143669,5,error
+covtype,4.0,shift,common top-k,Book recipe − ToaD w/ penalty,-0.004283882515941928,0.01523224077637301,0.4785236783689831,5,error
+covtype,4.0,shift,other k (control),Book recipe − ToaD w/ penalty,0.0017291578817528908,0.013767215879003999,0.7448807230829224,5,error
+covtype,4.0,shift,own top-k,Book recipe − ToaD w/ penalty,-0.004283882515941928,0.01523224077637301,0.4785236783689831,5,error
+covtype,64.0,noise,common top-k,Book recipe − ToaD w/ penalty,0.010326755763620554,0.009487539211987158,0.03908502609117247,5,error
+covtype,64.0,noise,other k (control),Book recipe − ToaD w/ penalty,-0.018835428804190372,0.06481647175246336,0.46500566585492004,5,error
+covtype,64.0,noise,own top-k,Book recipe − ToaD w/ penalty,0.010152922041599621,0.009027120124939818,0.03543391110661633,5,error
+covtype,64.0,shift,common top-k,Book recipe − ToaD w/ penalty,0.0009483404042924914,0.022485361901442052,0.9124256825038409,5,error
+covtype,64.0,shift,other k (control),Book recipe − ToaD w/ penalty,-0.024527766064559437,0.1244741988552245,0.6134000666243499,5,error
+covtype,64.0,shift,own top-k,Book recipe − ToaD w/ penalty,0.0009483404042924914,0.022485361901442052,0.9124256825038409,5,error
